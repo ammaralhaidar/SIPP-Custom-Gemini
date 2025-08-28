@@ -1,0 +1,5 @@
+<odoo>
+	<data>
+		<menuitem id="bsi_top_menu" name="BSI" sequence="40" web_icon="pesantren_integrasi_bsi,static/description/icon.png"/>
+	</data>
+</odoo>

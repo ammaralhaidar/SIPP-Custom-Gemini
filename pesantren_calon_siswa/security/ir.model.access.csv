@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_calon_siswa,calon.siswa,model_calon_siswa,base.group_user,1,1,1,1
+access_biaya_daftar_ulang,biaya.daftar.ulang,model_biaya_daftar_ulang,base.group_user,1,1,1,1
+access_api_token,api.token,model_api_token,base.group_user,1,1,1,1
